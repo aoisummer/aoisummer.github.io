@@ -323,5 +323,8 @@
   { "cid": 1329, "equipmentName": "纯白魅影", "addDate": "2026-11-30", "slot": 1 },
   { "cid": 1124, "equipmentName": "星光礼裙·卯月", "addDate": "2026-11-30", "slot": 2 },
   { "cid": 1125, "equipmentName": "星光礼裙·凛", "addDate": "2026-11-30", "slot": 2 },
-  { "cid": 1126, "equipmentName": "星光礼裙·未央", "addDate": "2026-11-30", "slot": 2 }
+  { "cid": 1126, "equipmentName": "星光礼裙·未央", "addDate": "2026-11-30", "slot": 2 },
+  { "cid": 1144, "equipmentName": "紫藤庐圣诞火鸡", "addDate": "2026-12-14", "slot": 2 },
+  { "cid": 1145, "equipmentName": "咲恋救济院圣诞蛋糕", "addDate": "2026-12-14", "slot": 2 },
+  { "cid": 1810, "equipmentName": "", "addDate": "2026-12-30", "slot": 1 }
 ]
